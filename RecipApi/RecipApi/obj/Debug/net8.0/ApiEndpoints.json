@@ -1,0 +1,39 @@
+[
+  {
+    "ContainingType": "RecipApi.Api.Controllers.RecipeApiController",
+    "Method": "GetPersonalizedRecipes",
+    "RelativePath": "api/RecipeApi/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RecipApi.Api.Controllers.RecipeApiController",
+    "Method": "UpdatePreferences",
+    "RelativePath": "api/RecipeApi/preferences/{userId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "RecipApi.Core.Models.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
